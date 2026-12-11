@@ -15,11 +15,8 @@
 | [Livres Gourmands](https://github.com/fahd2001/livres-gourmands) | Librairie en ligne : comptes JWT, panier, Stripe Checkout | React 19 · Express · MySQL · Stripe |
 | [BiblioTech](https://github.com/fahd2001/bibliotech) | Gestion de bibliothèque : emprunts, activités, rapports | C# · WinForms · EF Core · SQL Server |
 | [AgentConnect 007](https://github.com/fahd2001/agentconnect-007) | App mobile d'authentification sécurisée | NativeScript · TypeScript |
-
-## En cours
-
-- 🚧 **PayCore** — microservice de paiement multi-fournisseurs, Docker, AWS, CI/CD
-- 🚧 **Livres Gourmands v2** — recherche en langage naturel et recommandations par IA
+| [MyShop](https://github.com/fahd2001/myshop) | API REST de catalogue : validation middleware, contraintes SQL | Node.js · Express · SQLite · React |
+| [Fitstart](https://github.com/fahd2001/fitstart-design) | Identité visuelle et maquette d'une app de fitness | Illustrator · Adobe XD |
 
 ## Stack
 
