@@ -13,6 +13,7 @@
 | --- | --- | --- |
 | [PayGate .NET](https://github.com/fahd2001/paygate-dotnet) | Passerelle de paiement, webhooks Stripe signés, architecture en couches | C# · ASP.NET Core 8 · EF Core · Stripe |
 | [Livres Gourmands](https://github.com/fahd2001/livres-gourmands) | Librairie en ligne : comptes JWT, panier, Stripe Checkout | React 19 · Express · MySQL · Stripe |
+| [BiblioTech](https://github.com/fahd2001/bibliotech) | Gestion de bibliothèque : emprunts, activités, rapports | C# · WinForms · EF Core · SQL Server |
 | [AgentConnect 007](https://github.com/fahd2001/agentconnect-007) | App mobile d'authentification sécurisée | NativeScript · TypeScript |
 
 ## En cours
