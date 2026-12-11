@@ -2,10 +2,18 @@
 
 **Développeur full stack junior** · React · Node.js · .NET 8 · Intégration de paiements Stripe
 
-Étudiant en techniques de l'informatique, je conçois des applications web, mobiles et desktop de bout en bout, de la maquette Figma à l'API sécurisée. Je cherche un stage ou un premier poste de développeur.
+Finissant en Programmation de nouveaux médias à l'Institut Grasset (Montréal), après une formation en réseaux et télécommunications à l'ENSA de Fès, je conçois des applications web, mobiles et desktop de bout en bout, de la maquette Figma à l'API sécurisée. Je cherche un stage ou un premier poste de développeur.
 
 <!-- Remplace par ton vrai lien -->
 [LinkedIn](https://www.linkedin.com/in/TON-PROFIL) · ✉️ ton.email@exemple.com
+
+## Expérience
+
+**Stagiaire développeur UI/UX — Fédération Internationale de Football Corporatif** · Montréal · mai–juin 2026
+
+- MVP d'une marketplace de sports corporatifs (clients ↔ coachs) prototypé dans FlutterFlow et Figma
+- Parcours client (filtres, profils, messagerie, réservation) et tableau de bord coach (métriques, réservations, disponibilités)
+- Rapport d'architecture (application unique vs deux applications) et guide de bonnes pratiques UI/UX
 
 ## Projets phares
 
@@ -28,5 +36,6 @@
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Stripe](https://img.shields.io/badge/-Stripe-635BFF?logo=stripe&logoColor=white)
+![FlutterFlow](https://img.shields.io/badge/-FlutterFlow-4B39EF?logo=flutter&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
