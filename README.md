@@ -2,7 +2,7 @@
 
 **Développeur full stack junior** · React · Node.js · .NET 8 · Intégration de paiements Stripe
 
-Finissant en Programmation de nouveaux médias à l'Institut Grasset (Montréal), après une formation en réseaux et télécommunications à l'ENSA de Fès, je conçois des applications web, mobiles et desktop de bout en bout, de la maquette Figma à l'API sécurisée. Je cherche un stage ou un premier poste de développeur.
+Finissant en Programmation de nouveaux médias à l'Institut Grasset (Montréal), après une formation en réseaux et télécommunications à l'ENSA de Fès, je conçois des applications web, mobiles et desktop de bout en bout, de la maquette Figma à l'API sécurisée. Je cherche un premier poste de développeur.
 
 <!-- Remplace par ton vrai lien -->
 [LinkedIn](https://www.linkedin.com/in/TON-PROFIL) · ✉️ ton.email@exemple.com
