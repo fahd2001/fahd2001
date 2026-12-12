@@ -1,8 +1,8 @@
 # Fahd Mammou
 
-**Développeur full stack junior** · React · Node.js · .NET 8 · Intégration de paiements Stripe
+**Développeur Web full stack · Designer UI/UX · Soutien informatique · Supervision d'équipe** · Montréal
 
-Finissant en Programmation de nouveaux médias à l'Institut Grasset (Montréal), après une formation en réseaux et télécommunications à l'ENSA de Fès, je conçois des applications web, mobiles et desktop de bout en bout, de la maquette Figma à l'API sécurisée. Je cherche un premier poste de développeur.
+Diplômé en Programmation des nouveaux médias de l'Institut Grasset (Montréal), après une formation en réseaux et télécommunications à l'ENSA de Fès, je conçois des applications de la maquette Figma à l'API sécurisée, je les teste, et je sais accompagner leurs utilisateurs. Je cherche un poste en développement, en design ou en soutien informatique.
 
 🌐 [fahd2001.github.io](https://fahd2001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/fahdmammou) · ✉️ mammoufahd@gmail.com
 
@@ -14,12 +14,17 @@ Finissant en Programmation de nouveaux médias à l'Institut Grasset (Montréal)
 - Parcours client (filtres, profils, messagerie, réservation) et tableau de bord coach (métriques, réservations, disponibilités)
 - Rapport d'architecture (application unique vs deux applications) et guide de bonnes pratiques UI/UX
 
+**Portier et superviseur d'équipe — Platinum Sécurité** · Montréal · depuis juillet 2025
+
+- Supervision d'une équipe d'agents lors d'événements très achalandés, gestion des situations difficiles
+
 ## Projets phares
 
 | Projet | Description | Stack |
 | --- | --- | --- |
-| [PayGate .NET](https://github.com/fahd2001/paygate-dotnet) | Passerelle de paiement, webhooks Stripe signés, architecture en couches | C# · ASP.NET Core 8 · EF Core · Stripe |
-| [Livres Gourmands](https://github.com/fahd2001/livres-gourmands) | Librairie en ligne : comptes JWT, panier, Stripe Checkout | React 19 · Express · MySQL · Stripe |
+| [Helpdesk TI](https://github.com/fahd2001/helpdesk-ti) | Soutien informatique : délais de service (SLA), rôles employé/agent/superviseur, tableau de bord. 26 tests, CI, Docker · [démo](https://fahd2001.github.io/helpdesk-ti/) | React · TypeScript · Node.js · SQLite |
+| [PayGate .NET](https://github.com/fahd2001/paygate-dotnet) | Passerelle de paiement, webhooks Stripe idempotents, architecture en couches. 20 tests xUnit, CI | C# · ASP.NET Core 8 · EF Core · Stripe |
+| [Livres Gourmands](https://github.com/fahd2001/livres-gourmands) | Librairie en ligne : comptes JWT, paiement Stripe aux prix vérifiés par le serveur. Tests, CI | React 19 · Express · MySQL · Stripe |
 | [BiblioTech](https://github.com/fahd2001/bibliotech) | Gestion de bibliothèque : emprunts, activités, rapports | C# · WinForms · EF Core · SQL Server |
 | [AgentConnect 007](https://github.com/fahd2001/agentconnect-007) | App mobile d'authentification sécurisée | NativeScript · TypeScript |
 | [MyShop](https://github.com/fahd2001/myshop) | API REST de catalogue : validation middleware, contraintes SQL | Node.js · Express · SQLite · React |
@@ -38,3 +43,6 @@ Finissant en Programmation de nouveaux médias à l'Institut Grasset (Montréal)
 ![FlutterFlow](https://img.shields.io/badge/-FlutterFlow-4B39EF?logo=flutter&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?logo=vitest&logoColor=white)
