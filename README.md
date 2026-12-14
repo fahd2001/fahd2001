@@ -4,17 +4,17 @@
 
 Diplômé en Programmation des nouveaux médias de l'Institut Grasset (Montréal), après une formation en réseaux et télécommunications à l'ENSA de Fès, je conçois des applications de la maquette Figma à l'API sécurisée, je les teste, et je sais accompagner leurs utilisateurs. Je cherche un poste en développement, en design ou en soutien informatique.
 
-🌐 [fahd2001.github.io](https://fahd2001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/fahdmammou) · ✉️ mammoufahd@gmail.com
+[fahd2001.github.io](https://fahd2001.github.io) · [LinkedIn](https://www.linkedin.com/in/fahdmammou) · mammoufahd@gmail.com
 
 ## Expérience
 
-**Stagiaire développeur UI/UX — Fédération Internationale de Football Corporatif** · Montréal · mai–juin 2026
+**Stagiaire développeur UI/UX, Fédération Internationale de Football Corporatif** · Montréal · mai–juin 2026
 
-- MVP d'une marketplace de sports corporatifs (clients ↔ coachs) prototypé dans FlutterFlow et Figma
+- MVP d'une marketplace de sports corporatifs (clients et coachs) prototypé dans FlutterFlow et Figma
 - Parcours client (filtres, profils, messagerie, réservation) et tableau de bord coach (métriques, réservations, disponibilités)
 - Rapport d'architecture (application unique vs deux applications) et guide de bonnes pratiques UI/UX
 
-**Portier et superviseur d'équipe — Platinum Sécurité** · Montréal · depuis juillet 2025
+**Portier et superviseur d'équipe, Platinum Sécurité** · Montréal · depuis juillet 2025
 
 - Supervision d'une équipe d'agents lors d'événements très achalandés, gestion des situations difficiles
 
@@ -28,7 +28,7 @@ Diplômé en Programmation des nouveaux médias de l'Institut Grasset (Montréal
 | [BiblioTech](https://github.com/fahd2001/bibliotech) | Gestion de bibliothèque : emprunts, activités, rapports | C# · WinForms · EF Core · SQL Server |
 | [AgentConnect 007](https://github.com/fahd2001/agentconnect-007) | App mobile d'authentification sécurisée | NativeScript · TypeScript |
 | [MyShop](https://github.com/fahd2001/myshop) | API REST de catalogue : validation middleware, contraintes SQL | Node.js · Express · SQLite · React |
-| [Fitstart](https://github.com/fahd2001/fitstart-design) | Étude de cas UI/UX : prototype cliquable, système de design, logo · [voir](https://fahd2001.github.io/fitstart-design/) | Illustrator · Adobe XD · HTML/CSS |
+| [Fitstart](https://github.com/fahd2001/fitstart-design) | Étude de cas UI/UX : prototype cliquable, système de design, logo, fichier Figma · [voir](https://fahd2001.github.io/fitstart-design/) | Figma · Illustrator · HTML/CSS |
 
 ## Stack
 
