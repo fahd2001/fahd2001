@@ -28,7 +28,7 @@ Diplômé en Programmation des nouveaux médias de l'Institut Grasset (Montréal
 | [BiblioTech](https://github.com/fahd2001/bibliotech) | Gestion de bibliothèque : emprunts, activités, rapports | C# · WinForms · EF Core · SQL Server |
 | [AgentConnect 007](https://github.com/fahd2001/agentconnect-007) | App mobile d'authentification sécurisée | NativeScript · TypeScript |
 | [MyShop](https://github.com/fahd2001/myshop) | API REST de catalogue : validation middleware, contraintes SQL | Node.js · Express · SQLite · React |
-| [Fitstart](https://github.com/fahd2001/fitstart-design) | Identité visuelle et maquette d'une app de fitness | Illustrator · Adobe XD |
+| [Fitstart](https://github.com/fahd2001/fitstart-design) | Étude de cas UI/UX : prototype cliquable, système de design, logo · [voir](https://fahd2001.github.io/fitstart-design/) | Illustrator · Adobe XD · HTML/CSS |
 
 ## Stack
 
