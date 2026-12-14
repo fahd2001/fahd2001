@@ -23,8 +23,8 @@ Diplômé en Programmation des nouveaux médias de l'Institut Grasset (Montréal
 | Projet | Description | Stack |
 | --- | --- | --- |
 | [Helpdesk TI](https://github.com/fahd2001/helpdesk-ti) | Soutien informatique : délais de service (SLA), rôles employé/agent/superviseur, tableau de bord. 26 tests, CI, Docker · [démo](https://fahd2001.github.io/helpdesk-ti/) | React · TypeScript · Node.js · SQLite |
-| [PayGate .NET](https://github.com/fahd2001/paygate-dotnet) | Passerelle de paiement, webhooks Stripe idempotents, architecture en couches. 20 tests xUnit, CI | C# · ASP.NET Core 8 · EF Core · Stripe |
-| [Livres Gourmands](https://github.com/fahd2001/livres-gourmands) | Librairie en ligne : comptes JWT, paiement Stripe aux prix vérifiés par le serveur. Tests, CI | React 19 · Express · MySQL · Stripe |
+| [PayGate .NET](https://github.com/fahd2001/paygate-dotnet) | Passerelle de paiement protégée contre les doubles paiements, webhooks idempotents, architecture en couches. 22 tests xUnit, CI | C# · ASP.NET Core 8 · EF Core · Stripe |
+| [Livres Gourmands](https://github.com/fahd2001/livres-gourmands) | Librairie en ligne : recherche, panier borné au stock, paiement Stripe aux prix vérifiés par le serveur. 21 tests, CI | React 19 · Express · MySQL · Stripe |
 | [BiblioTech](https://github.com/fahd2001/bibliotech) | Gestion de bibliothèque : emprunts, activités, rapports | C# · WinForms · EF Core · SQL Server |
 | [AgentConnect 007](https://github.com/fahd2001/agentconnect-007) | App mobile d'authentification sécurisée | NativeScript · TypeScript |
 | [MyShop](https://github.com/fahd2001/myshop) | API REST de catalogue : validation middleware, contraintes SQL | Node.js · Express · SQLite · React |
